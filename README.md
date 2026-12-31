@@ -1,6 +1,6 @@
 # The Eberts TV
 
-This repository contains a custom launcher I made for my TV that helps debloat it and provides a custom home screen that displays my family’s Google Calendar and news from sources like Hacker News.
+This repository contains a custom launcher I made for my TV that helps debloat it and provides a custom home screen that displays my family’s Google Calendar and news from sources like Hacker News. I wrote about it in this [blog post](https://chrisebert.net/reclaim-your-google-tv-with-a-custom-launcher/).
 
 ## Background
 
